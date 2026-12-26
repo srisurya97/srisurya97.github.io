@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Robust</title>
-<meta name="description" content="Free software for phones: RobustBoot, RobustOS-UbuntuTouch and the Linux kernel under both.">
+<meta name="description" content="Free software for phones: RobustBoot, RobustOS-UbuntuTouch, their Linux kernel, and RobustUI.">
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Roboto+Mono&display=swap" rel="stylesheet">
@@ -29,48 +29,21 @@ footer{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:space-between;p
 @media(max-width:520px){nav,.w{width:calc(100% - 32px)}nav{gap:18px}nav svg{height:36px}nav .x{display:none}.btn{flex:1 1 auto}.phones{gap:10px}.ph{border-radius:22px;padding:10px 5px}ol li{padding:20px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 nav a:first-child{font-size:28px;font-weight:300;letter-spacing:-.01em}
-.stack{display:grid;gap:12px;margin-top:44px}.stack a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) 64px;gap:10px 36px;align-items:center;text-decoration:none;border:1px solid var(--edge);border-radius:30px;background:var(--card);padding:clamp(24px,3.4vw,40px);transition:border-color .12s}
-.tb{border:1px solid var(--edge);border-radius:26px;background:var(--card);margin-top:44px;overflow:hidden}table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{text-align:left;vertical-align:top;padding:15px 26px}th{font-weight:400;font-size:15px;color:var(--t2);padding-block:20px}th small{display:block;font-size:13px}td{border-top:1px solid #29292b;font-size:17px}td.y{color:var(--accent)}td.n{color:#8b8b90}
-.stack a:hover{border-color:var(--accent)}.stack .go{text-align:right;color:var(--accent);font-size:17px;white-space:nowrap}.stack h3{overflow-wrap:anywhere}
-@media(max-width:820px){.stack a{grid-template-columns:minmax(0,1fr)}.stack .go{text-align:left}.tb{margin-top:30px}th,td{padding:12px 6px;font-size:15px}th{font-size:12px}th small{font-size:10px}th:first-child,td:first-child{padding-left:18px;width:29%}.ph3 th:first-child,.ph3 td:first-child{width:40%}}
+.top{padding-top:clamp(20px,5vw,70px)}.top p{font-size:20px;margin-top:24px}
+.go{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}.go .btn{padding:8px 12px;min-height:68px;text-align:center;transition:transform .12s,border-color .12s}.go .btn:hover{border-color:var(--accent)}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(44px,6vw,80px)}
+@media(max-width:1000px){.go{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.go{grid-template-columns:minmax(0,1fr)}.shots{gap:10px}}
 </style></head><body>
 <nav aria-label="Main"><a href="#top">Robust</a><a href="https://github.com/srisurya97">GitHub</a></nav>
-<main id="top">
-<div class="w hero"><div><h1>old phones, new systems.</h1>
-<p>Robust is a family of free software for phones: a boot menu to choose from, a system to install, and a current Linux kernel under both.</p>
-<div class="row"><a class="btn p" href="/RobustBoot/">start with RobustBoot</a></div>
-<p class="note">Everything here is a test version. <a href="#phones">Supported phones</a>, <a href="#hardware">supported hardware</a></p></div>
-<div class="phones"><div class="ph"><img src="img/boot-menu.webp" width="720" height="1280" alt="RobustBoot's boot menu with LineageOS and Ubuntu Touch"></div><div class="ph"><img src="img/ubuntu-touch.webp" width="720" height="1280" alt="Ubuntu Touch's list of apps"></div></div></div>
-<section class="w"><h2>how they fit together</h2><div class="stack">
-<a href="/RobustOS-UbuntuTouch/"><h3>RobustOS-UbuntuTouch</h3><p>Ubuntu Touch in a zip, ready to install. It runs beside Android.</p><span class="go">see it</span></a>
-<a href="/RobustBoot/"><h3>RobustBoot</h3><p>The recovery and boot menu. It installs systems, starts them and backs them up.</p><span class="go">see it</span></a>
-<a href="https://github.com/srisurya97/RobustBoot-linux"><h3>RobustBoot-linux</h3><p>The Linux 7.4 kernel both of them run on, with the drivers phones need.</p><span class="go">source</span></a>
-</div></section>
-<section class="w" id="phones"><h2>supported phones</h2><div class="tb ph3"><table>
-<thead><tr><th>phone</th><th>code name</th><th>chip</th></tr></thead>
-<tbody><tr><td>Xiaomi Redmi 4X</td><td data-l="code name">santoni</td><td data-l="chip">Snapdragon 435 (MSM8940)</td></tr>
-<tr><td>Xiaomi Redmi Note 5A Prime / Y1</td><td data-l="code name">ugg</td><td data-l="chip">Snapdragon 435 (MSM8940)</td></tr></tbody></table></div></section>
-<section class="w" id="hardware"><h2>supported hardware</h2><div class="tb"><table>
-<thead><tr><th>hardware</th><th>RobustBoot</th><th>RobustOS-<wbr>UbuntuTouch</th><th>RobustBoot-linux<small>robustboot-mainline</small></th></tr></thead>
-<tbody><tr><td>screen, 60 pictures a second</td><td data-l="RobustBoot" class="y">yes</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>touch, volume and power keys</td><td data-l="RobustBoot" class="y">yes</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>internal storage and SD card</td><td data-l="RobustBoot" class="y">yes</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>Wi-Fi</td><td data-l="RobustBoot" class="y">yes</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>USB to a computer</td><td data-l="RobustBoot" class="y">yes</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>USB sticks</td><td data-l="RobustBoot" class="y">yes</td><td data-l="RobustOS-UbuntuTouch" class="n">not yet</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>battery level</td><td data-l="RobustBoot" class="y">yes</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>vibration</td><td data-l="RobustBoot" class="y">yes</td><td data-l="RobustOS-UbuntuTouch" class="n">not yet</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>graphics unit</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>loudspeaker, microphone</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>headphones</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="n">not yet</td><td data-l="RobustBoot-linux" class="n">not yet</td></tr>
-<tr><td>front and back camera</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="y">photos</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>video decoding</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>Bluetooth</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="y">finds devices</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>sensors</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="y">turns the screen</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>GPS</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="y">yes</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-<tr><td>mobile network</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="y">finds networks</td><td data-l="RobustBoot-linux" class="y">finds networks</td></tr>
-<tr><td>suspend</td><td data-l="RobustBoot" class="n">not used</td><td data-l="RobustOS-UbuntuTouch" class="n">not yet</td><td data-l="RobustBoot-linux" class="y">yes</td></tr>
-</tbody></table></div>
-<p style="margin-top:20px">The list describes santoni. On ugg the cameras are not supported, and other parts can differ. <a href="https://github.com/srisurya97/RobustBoot/issues">Tell us what you see</a>.</p></section></main>
-<footer class="w"><span>Built by srisurya. Screens show example data.</span><div><a href="https://github.com/srisurya97/RobustBoot/issues">report a problem</a></div></footer>
+<main id="top" class="w"><div class="top"><h1>old phones, new systems.</h1>
+<div class="go"><a class="btn" href="/RobustBoot/">RobustBoot</a><a class="btn" href="/RobustOS-UbuntuTouch/">RobustOS-UbuntuTouch</a><a class="btn" href="/RobustBoot-linux/">RobustBoot-mainline kernel</a><a class="btn" href="/RobustUI/">RobustUI</a></div></div>
+<div class="shots">
+<div class="ph"><img src="img/boot-menu.webp" width="720" height="1280" alt="RobustBoot's boot menu with LineageOS and Ubuntu Touch"></div>
+<div class="ph"><img src="img/robustboot.webp" width="720" height="1280" alt="RobustBoot's home screen"></div>
+<div class="ph"><img src="img/ubuntu-touch.webp" width="720" height="1280" alt="Ubuntu Touch's list of apps"></div>
+<div class="ph"><img src="img/settings.webp" width="720" height="1280" alt="Ubuntu Touch's settings"></div>
+</div></main>
+<footer class="w"><span>Built by srisurya. Screens show example data.</span></footer>
 </body></html>
