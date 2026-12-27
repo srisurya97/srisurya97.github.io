@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Robust</title>
-<meta name="description" content="Software for phones: RobustBoot, RobustOS-UbuntuTouch, RobustBrowserLite, their Linux kernel, and RobustUI.">
+<meta name="description" content="Software for phones: RobustBoot and its browser plugin RobustBrowserLite, RobustOS-UbuntuTouch, their Linux kernel, and RobustUI.">
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Roboto+Mono&display=swap" rel="stylesheet">
@@ -40,7 +40,7 @@ nav a:first-child{font-size:28px;font-weight:300;letter-spacing:-.01em}
 .fit b{display:block;font-weight:300;font-size:23px;line-height:1.25}.fit small{display:block;font-size:15px;color:var(--t2);margin-top:4px}
 .fit ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}.fit li{padding:14px 24px}.fit i{height:1px;background:var(--accent);position:relative;margin-inline:5px}
 .fit i:after{content:"";position:absolute;right:0;top:-4px;width:8px;height:8px;border:solid var(--accent);border-width:1px 1px 0 0;transform:rotate(45deg)}
-.tb{border:1px solid var(--edge);border-radius:26px;background:var(--card);margin-top:44px;overflow:hidden}table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{text-align:left;vertical-align:top;padding:15px 26px}th{font-weight:400;font-size:15px;color:var(--t2);padding-block:20px}td{border-top:1px solid #29292b}
+.tb{border:1px solid var(--edge);border-radius:26px;background:var(--card);margin-top:44px;overflow:hidden}table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{text-align:left;vertical-align:top;padding:15px 26px}td small{display:block;font-size:15px;color:var(--t2);margin-top:2px}th{font-weight:400;font-size:15px;color:var(--t2);padding-block:20px}td{border-top:1px solid #29292b}
 @media(max-width:820px){.pro a,.pro .wd{grid-column:1/-1}.fit{grid-template-columns:minmax(0,1fr)}.fit i{width:1px;height:26px;margin:5px auto}.fit i:after{right:-4px;top:auto;bottom:0;transform:rotate(135deg)}.tb{margin-top:30px}th,td{padding:13px 8px;font-size:16px}th{font-size:14px}th:first-child,td:first-child{padding-left:18px;width:46%}}
 </style></head><body>
 <nav aria-label="Main"><a href="#top">Robust</a><a class="x" href="#projects">projects</a><a class="x" href="#latest">latest versions</a><a href="https://github.com/srisurya97">GitHub</a></nav>
@@ -51,18 +51,18 @@ nav a:first-child{font-size:28px;font-weight:300;letter-spacing:-.01em}
 <section class="w" id="projects"><h2>projects</h2><div class="pro">
 <a href="/RobustBoot/"><div class="pic"><img src="img/robustboot.webp" width="720" height="1280" loading="lazy" alt="RobustBoot's home screen"></div><div class="tx"><h3>RobustBoot</h3><p>Recovery with multiboot: install systems, keep backups, and rescue your phone without a computer.</p><b>see RobustBoot</b></div></a>
 <a href="/RobustOS-UbuntuTouch/"><div class="pic"><img src="img/ubuntu-touch.webp" width="720" height="1280" loading="lazy" alt="Ubuntu Touch's list of apps"></div><div class="tx"><h3>RobustOS-UbuntuTouch</h3><p>Ubuntu 26.04 with the Lomiri interface, in one zip for RobustBoot.</p><b>see Ubuntu Touch</b></div></a>
-<a href="https://github.com/srisurya97/RobustBrowserLite"><div class="pic end"><img src="img/browser.webp" width="720" height="672" loading="lazy" alt="The browser with a download running"></div><div class="tx"><h3>RobustBrowserLite</h3><p>A light web browser inside RobustBoot. Download a ROM before any system is started.</p><b>see it on GitHub</b></div></a>
+<a href="https://github.com/srisurya97/RobustBrowserLite"><div class="pic end"><img src="img/browser.webp" width="720" height="672" loading="lazy" alt="The browser plugin in RobustBoot with a download running"></div><div class="tx"><h3>RobustBrowserLite</h3><p>A plugin for RobustBoot: a light web browser. Download a ROM before any system is started.</p><b>see it on GitHub</b></div></a>
 <a class="wd" href="/RobustBoot-linux/"><div class="tx"><h3>RobustBoot-mainline kernel</h3><p>Linux 7.4 for phones, with our drivers and repairs. RobustBoot and Ubuntu Touch run on it.</p><b>see the kernel</b></div></a>
 <a class="wd" href="/RobustUI/"><div class="tx"><h3>RobustUI</h3><p>A home screen for Android: tiles, feeds and search. Coming to Google Play.</p><b>see RobustUI</b></div></a>
 </div></section>
 <section class="w"><h2>how they fit together</h2><p class="lead">RobustBoot shows the boot menu and starts the system you choose. The systems stay apart, each in its own space.</p>
-<div class="fit"><div><b>your phone starts</b><small>unlocked bootloader</small></div><i></i><div class="rb"><b>RobustBoot</b><small>the boot menu: choose a system, or open the recovery with its add-ons</small></div><i></i>
+<div class="fit"><div><b>your phone starts</b><small>unlocked bootloader</small></div><i></i><div class="rb"><b>RobustBoot</b><small>the boot menu: choose a system, or open the recovery with its plugins, such as RobustBrowserLite</small></div><i></i>
 <ul><li><b>Android</b><small>with RobustUI as its home screen, if you like</small></li><li><b>Ubuntu Touch</b><small>RobustOS-UbuntuTouch, on our Linux 7.4 kernel</small></li><li><b>Sailfish OS</b><small>community builds</small></li></ul></div></section>
 <section class="w" id="latest"><h2>latest versions</h2><div class="tb"><table>
 <thead><tr><th>project</th><th>version</th></tr></thead>
 <tbody><tr><td>RobustBoot</td><td><a href="https://github.com/srisurya97/RobustBoot/releases/tag/v0.7.1-mainline-7.4">0.7.1</a></td></tr>
 <tr><td>RobustOS-UbuntuTouch</td><td><a href="https://github.com/srisurya97/RobustOS-UbuntuTouch/releases/tag/v0.1-r2">0.1</a></td></tr>
-<tr><td>RobustBrowserLite</td><td><a href="https://github.com/srisurya97/RobustBrowserLite/releases/tag/v0.1.1">0.1.1</a></td></tr>
+<tr><td>RobustBrowserLite<small>plugin for RobustBoot</small></td><td><a href="https://github.com/srisurya97/RobustBrowserLite/releases/tag/v0.1.1">0.1.1</a></td></tr>
 <tr><td>RobustBoot-mainline kernel</td><td><a href="https://github.com/srisurya97/RobustBoot-linux">Linux 7.4</a></td></tr>
 <tr><td>RobustUI</td><td>coming to Google Play</td></tr></tbody></table></div></section>
 </main>
